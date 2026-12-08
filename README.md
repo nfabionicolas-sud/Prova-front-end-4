@@ -1,35 +1,35 @@
-Site de Formula 1
+Prova Front-End 4
 
-Projeto desenvolvido em HTML puro para uma atividade academica de Front-End.
+Objetivo
 
-Sobre o projeto
+Desenvolver um site utilizando HTML, aplicando conceitos de estruturação de páginas, organização de conteúdo e elementos semânticos.
 
-O site apresenta informacoes sobre a Formula 1, com paginas dedicadas a pilotos, circuitos e carros marcantes da categoria.
+Tecnologias utilizadas
 
-Paginas
+HTML5
 
-* Inicio
-* Pilotos
-* Circuitos
-* Carros
-* Formulario
+Visual Studio Code
 
-Recursos utilizados
+Git e GitHub
 
-* HTML5
-* Estrutura semantica
-* Tabelas
-* Formularios
-* Imagens
-* Audio local
-* Tags de organizacao e informacao
+Minha contribuição
 
- Organizacao
+Desenvolvi as páginas do projeto, organizei os arquivos e pastas e utilizei diferentes elementos HTML para estruturar o conteúdo do site.
 
-`html/` - paginas do site
-`img/` - imagens utilizadas
-`audio/` - arquivo de audio
-`video/` - arquivos de video
-`README.md` - informacoes sobre o projeto
+Organização
 
-Projeto desenvolvido por Fabio.
+html/: páginas do site.
+
+img/: imagens utilizadas.
+
+audio/: arquivos de áudio.
+
+video/: arquivos de vídeo.
+
+Evidências
+
+O projeto contém páginas HTML e arquivos de mídia utilizados durante o desenvolvimento.
+
+Aprendizados
+
+Aprendi a organizar melhor um projeto, utilizar elementos HTML e trabalhar com GitHub para armazenar e compartilhar meus códigos.
